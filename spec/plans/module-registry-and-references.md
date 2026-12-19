@@ -1,6 +1,6 @@
 # Plan: Module Registry and References
 
-**Status:** Under Review
+**Status:** In Review
 **Source Feature:** module-registry-and-references
 **Date:** 2026-06-04
 **Owner:** alex
@@ -57,4 +57,4 @@ Author `vectors.yaml` mapping `(registry, reference)` inputs to expected resolve
 None at this time.
 
 ---
-*This document follows the https://specscore.md/plan-specification*
+*This document follows the https://specscore.org/plan-specification*

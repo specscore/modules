@@ -1,11 +1,11 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Approved
 ---
 
 # Feature: Module Registry and References
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/specscore/modules/spec/features/module-registry-and-references?op=explore) | [Edit](https://specscore.studio/app/github.com/specscore/modules/spec/features/module-registry-and-references?op=edit) | [Ask question](https://specscore.studio/app/github.com/specscore/modules/spec/features/module-registry-and-references?op=ask) | [Request change](https://specscore.studio/app/github.com/specscore/modules/spec/features/module-registry-and-references?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/specscore/modules/spec/features/module-registry-and-references?op=explore) | [Edit](https://specscore.studio/app/github.com/specscore/modules/spec/features/module-registry-and-references?op=edit) | [Ask question](https://specscore.studio/app/github.com/specscore/modules/spec/features/module-registry-and-references?op=ask) | [Request change](https://specscore.studio/app/github.com/specscore/modules/spec/features/module-registry-and-references?op=request-change) |
 **Status:** Approved
 **Date:** 2026-06-04
 **Owner:** alex
@@ -238,4 +238,4 @@ All acceptance criteria are testable as pure functions (registry parsing/validat
 - Structured cross-repo `Source Ideas` linking back to DataTug's `shared-module-system` Idea (currently recorded in prose).
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
